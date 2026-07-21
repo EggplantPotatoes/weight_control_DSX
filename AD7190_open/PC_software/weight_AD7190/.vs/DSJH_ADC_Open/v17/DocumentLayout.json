@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Hejundong\\My_product\\weight_AD7190\\AD7190_open\\PC_software\\weight_AD7190\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|DSJH_ADC_Open\\DSJH_ADC_Open.csproj|h:\\hejundong\\my_product\\weight_ad7190\\ad7190_open\\pc_software\\weight_ad7190\\dsjh_adc_open\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|DSJH_ADC_Open\\DSJH_ADC_Open.csproj|solutionrelative:dsjh_adc_open\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "H:\\Hejundong\\My_product\\weight_AD7190\\AD7190_open\\PC_software\\weight_AD7190\\DSJH_ADC_Open\\Form1.cs",
+              "RelativeDocumentMoniker": "DSJH_ADC_Open\\Form1.cs",
+              "ToolTip": "H:\\Hejundong\\My_product\\weight_AD7190\\AD7190_open\\PC_software\\weight_AD7190\\DSJH_ADC_Open\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "DSJH_ADC_Open\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-20T10:08:46.078Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

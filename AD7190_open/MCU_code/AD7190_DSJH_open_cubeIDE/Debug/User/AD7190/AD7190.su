@@ -1,0 +1,6 @@
+../User/AD7190/AD7190.c:12:6:AD7190_Init	24	static
+../User/AD7190/AD7190.c:77:6:AD7190_Reset	16	static
+../User/AD7190/AD7190.c:90:9:AD7190_ReadID	16	static
+../User/AD7190/AD7190.c:103:9:AD7190_ReadStatus	16	static
+../User/AD7190/AD7190.c:115:9:AD7190_IsDataReady	16	static
+../User/AD7190/AD7190.c:127:9:AD7190_ReadData	16	static

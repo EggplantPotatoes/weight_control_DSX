@@ -1,0 +1,7 @@
+../User/BSP/flash.c:4:10:STMFLASH_ReadHalfWord	1
+../User/BSP/flash.c:9:6:STMFLASH_Write_NoCheck	2
+../User/BSP/flash.c:25:5:FLASH_ErasePage	2
+../User/BSP/flash.c:40:6:STMFLASH_Write	10
+../User/BSP/flash.c:94:6:STMFLASH_Read	2
+../User/BSP/flash.c:104:6:flash_write_float	1
+../User/BSP/flash.c:111:6:flash_read_float	1

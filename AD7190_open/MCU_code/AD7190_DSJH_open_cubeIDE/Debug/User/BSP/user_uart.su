@@ -1,0 +1,8 @@
+E:\ST\STM32CubeIDE_1.16.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.200.202406191623\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/stdio.h:220:5:fputc	16	static
+E:\ST\STM32CubeIDE_1.16.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.200.202406191623\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/stdio.h:218:5:fgetc	24	static
+../User/BSP/user_uart.c:45:5:_write	24	static
+../User/BSP/user_uart.c:52:6:print_uart_init	8	static
+../User/BSP/user_uart.c:66:6:uart1_send_data	16	static
+../User/BSP/user_uart.c:73:6:uart1_callback	16	static
+../User/BSP/user_uart.c:92:6:cmd_uart_timeout	4	static
+../User/BSP/user_uart.c:112:6:HAL_UART_RxCpltCallback	16	static
